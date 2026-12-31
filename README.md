@@ -16,9 +16,10 @@ Available from 15 March 2027 for an internship, and from September 2027 for a fu
 
 The trained model also runs in the browser: [try it here](https://mbissane-s.github.io/#projects).
 
-**[cinema-kg](https://github.com/mbissane-s/cinema-kg)**: a film knowledge graph built from Wikipedia and DBpedia, with question answering in SPARQL and link prediction. On 645 triples, TransE puts the right answer in its top 10 in 42% of cases, against 1.5% at random. Made with Maty Pene.
+In progress:
 
-In progress: filling gaps in financial price series with LSTM and GRU models (final-year project).
+- [velib-forecast](https://github.com/mbissane-s/velib-forecast): will there still be a bike at this Vélib' station in 30 minutes? Currently collecting the data, every 15 minutes.
+- Filling gaps in financial price series with LSTM and GRU models (final-year project).
 
 ## Stack
 
